@@ -1,3 +1,4 @@
+
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -13,6 +14,22 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import growlioCss from "../growlio.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+
+const adNestSchema = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://adnestbd.com/#organization",
+  name: "AdNest BD",
+  url: "https://adnestbd.com/",
+  description:
+    "AdNest BD provides digital marketing, social media marketing, creative content, and AI automation solutions.",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Comilla",
+    postalCode: "3500",
+    addressCountry: "BD",
+  },
+};
 
 function NotFoundComponent() {
   return (
@@ -79,24 +96,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     // Replace these placeholders with the app's name and description when first building the app.
     // Each content route, / included, must still set its own head(). Never add og:image or
     // twitter:image here: every page without its own would inherit the root's preview image.
-meta: [
-  { charSet: "utf-8" },
-  { name: "viewport", content: "width=device-width, initial-scale=1" },
-  { title: "AdNest BD — Digital Marketing & AI Automation Agency" },
-  { name: "description", content: "AdNest BD helps businesses grow with digital marketing, creative content, and AI automation solutions." },
-  { name: "author", content: "AdNest BD" },
-  { property: "og:title", content: "AdNest BD — Digital Marketing & AI Automation Agency" },
-  { property: "og:description", content: "Digital marketing, creative content, and AI automation solutions for growing businesses." },
-  { property: "og:type", content: "website" },
-  { name: "twitter:card", content: "summary_large_image" },
-],
+    meta: [
+      { charSet: "utf-8" },
+      { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { title: "AdNest BD — Digital Marketing & AI Automation Agency" },
+      { name: "description", content: "AdNest BD helps businesses grow with digital marketing, creative content, and AI automation solutions." },
+      { name: "author", content: "AdNest BD" },
+      { property: "og:title", content: "AdNest BD — Digital Marketing & AI Automation Agency" },
+      { property: "og:description", content: "Digital marketing, creative content, and AI automation solutions for growing businesses." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
       { rel: "stylesheet", href: growlioCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&family=Goudy+Bookletter+1911&display=swap" },
     ],
   }),
@@ -111,6 +128,12 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(adNestSchema),
+          }}
+        />
       </head>
       <body>
         {children}

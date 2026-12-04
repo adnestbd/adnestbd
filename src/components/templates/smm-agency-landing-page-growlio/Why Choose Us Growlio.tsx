@@ -101,7 +101,7 @@ const Whychooseus = () => {
   viewport={{ once: false, amount: 0.2 }}
 >
   <img
-    src="/assets/new.jpg"
+    src="/assets/new.webp"
     alt="Why Choose Us"
     style={{
       display: 'block',
@@ -241,7 +241,7 @@ const Whychooseus = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, amount: 0.2 }}
         >
-          <img src={"/assets/new.jpg"} alt="Why Choose Us" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          <img src={"/assets/new.webp"} alt="Why Choose Us" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
         </motion.div>
 
         {/* Left Column (Main text) */}

@@ -17,7 +17,7 @@ const Testimonials = () => {
     { id: '66', bg: '/assets/16.png', text: '"Great communication throughout."', fontSize: '16px' },
     { id: '67', bg: '/assets/17.png', text: '"Modern design and attention to detail."', fontSize: '16px' },
     { id: '68', bg: '/assets/18.png', text: '"Easy to work with and responsive."', fontSize: '14px' },
-    { id: '69', bg: '/assets/19.png', text: '"A positive experience for our business."', fontSize: '14px' },
+    { id: '69', bg: '/assets/19.webp', text: '"A positive experience for our business."', fontSize: '14px' },
     { id: '70', bg: '/assets/20.png', text: '"Professional work and great collaboration."', fontSize: '12px' }
   ];
 

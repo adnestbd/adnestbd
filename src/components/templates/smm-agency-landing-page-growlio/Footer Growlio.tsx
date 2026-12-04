@@ -104,13 +104,13 @@ const socialIcons = [
       {isMobile ? (
         <div style={{ width: '100%', backgroundColor: 'var(--growlio-ink-18)', display: 'flex', flexDirection: 'column', alignItems: 'center', overflow: 'hidden', position: 'relative', paddingTop: '60px' }}>
           
-          <motion.h1 
+          <motion.h2 
             style={{ fontSize: '60px', lineHeight: '64px', textAlign: 'center', color: 'var(--growlio-surface-1)', margin: '0 20px 40px', fontFamily: 'var(--font-display)' }}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
           >
             Don’t Hesitate to Reach Out
-          </motion.h1>
+          </motion.h2>
           
           <motion.div 
             className="get-started-btn animated-btn"
@@ -213,7 +213,7 @@ const socialIcons = [
         ))}
 
         <div className="footer-header">
-          <motion.h1 
+          <motion.h2 
             className="footer-title"
             initial="hidden"
             whileInView="visible"
@@ -238,7 +238,7 @@ const socialIcons = [
                 {i < arr.length - 1 && ' '}
               </React.Fragment>
             ))}
-          </motion.h1>
+          </motion.h2>
           
           <motion.div 
             className="get-started-btn animated-btn"

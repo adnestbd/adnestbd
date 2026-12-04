@@ -327,7 +327,7 @@ const About = () => {
 </div>
           {/* About title */}
           <div className="adnest-about-title-area">
-            <motion.h1
+            <motion.h2
               className="adnest-about-title"
               initial="hidden"
               whileInView="visible"
@@ -362,7 +362,7 @@ const About = () => {
                   {letter === " " ? "\u00A0" : letter}
                 </motion.span>
               ))}
-            </motion.h1>
+            </motion.h2>
 
             {/* Circular AdNest stamp */}
             <div className="adnest-about-stamp">

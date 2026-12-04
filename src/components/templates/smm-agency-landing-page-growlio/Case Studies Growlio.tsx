@@ -82,14 +82,14 @@ const caseStudiesData = [
     name: 'Booston - Electrolyte Drink',
     logo: 'Booston',
     description: 'We Introduced Booston’s Electrolyte Drink Through A Fresh Product Launch Strategy, Creating Engaging Product Visuals And Promotional Content To Highlight Its Refreshing Hydration Benefits. Our Awareness Campaign Helped Build Brand Recognition, Connect With New Audiences.',
-    image: '/assets/booston.png',
+    image: '/assets/booston.webp',
     metrics: ['+150% - Engagement', '+210% - Reach', '+190% - Sales']
   },
   {
     name: 'Amber Craft - Beauty',
     logo: 'Amber Craft',
     description: 'We Designed Premium Product Packaging For Amber Craft, Giving Its Handmade Beauty Creations A More Distinctive And Memorable Brand Presence. To Introduce The New Product, We Developed Engaging Promotional Creatives And Ran A Brand Awareness Campaign.',
-    image: '/assets/amber.png',
+    image: '/assets/amber.webp',
     metrics: ['+200% - Engagement', '+400% - Reach', '+310% - Sales']
   },
   {
@@ -102,7 +102,7 @@ const caseStudiesData = [
   {
     name: 'Bistro - Fast Food',
     logo: 'Bistro',
-    image: '/assets/bistro.png',
+    image: '/assets/bistro.webp',
     description: 'We Created A Complete Set Of Promotional Brand Posters For Bistro, Bringing Its Food Offers And Brand Identity Together Through Consistent Visual Design, We Ran Location-Focused Advertising To Reach People In The Surrounding Area, Increase Local Visibility, And Encourage More Visits.',
     metrics: ['+220% - Engagement', '+280% - Reach', '+170% - Visits']
   },

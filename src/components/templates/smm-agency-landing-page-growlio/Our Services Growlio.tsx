@@ -4,11 +4,11 @@ import media2 from "@/assets/a2.png.asset.json";
 import media3 from "@/assets/a1.png.asset.json";
 import media4 from "@/assets/a1.png.asset.json";
 import media5 from "@/assets/a2.png.asset.json";
-import media6 from "@/assets/ad1.jpg";
-import media7 from "@/assets/ad2.jpg";
-import ugc1 from "@/assets/ugc1.png";
-import ugc2 from "@/assets/ugc2.png";
-import ugc3 from "@/assets/ugc3.png";
+import media6 from "@/assets/ad1.webp";
+import media7 from "@/assets/ad2.webp";
+import ugc1 from "@/assets/ugc1.webp";
+import ugc2 from "@/assets/ugc2.webp";
+import ugc3 from "@/assets/ugc3.webp";
 
 import { Button } from "@/components/ui/button";
 
