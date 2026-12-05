@@ -56,9 +56,7 @@ export default function GrowlioPage() {
 
         <div id="footer" data-growlio="Footer">
           <Section9 />
-        </div>
-              <div id="footer" data-growlio="Footer">
-          <Section9 />
+
         </div>
 
         
