@@ -483,7 +483,7 @@ meaningful digital solutions through research,
 thoughtful planning, and creative execution.
 We focus on practical solutions that strengthen
 brand identity, improve online visibility, and create
-lasting connections between businesses and customers.
+lasting connections between businesses and customers..
                 </motion.p>
 
                 <motion.p
