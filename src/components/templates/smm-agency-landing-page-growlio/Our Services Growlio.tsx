@@ -82,7 +82,7 @@ const Card1Design = () => (
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--growlio-surface-3)"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
               </div>
               <div style={{ width: '32px', height: '32px', borderRadius: '8px', backgroundColor: 'var(--growlio-coral-7)', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--growlio-surface-3)"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29.01 29.01 0 001 11.75a29.01 29.01 0 00.46 5.33 2.78 2.78 0 001.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29.01 29.01 0 00.46-5.33 29.01 29.01 0 00-.46-5.33zM9.75 15.02V8.48l5.75 3.27-5.75 3.27z"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--growlio-surface-3)"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29.01 29.01 0 001 11.75a29.01 29.01 0 00.46 5.33 2.78 2.78 0 001.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29.01 29.01 0 00.46-5.33zM9.75 15.02V8.48l5.75 3.27-5.75 3.27z"/></svg>
               </div>
             </div>
           </div>
@@ -104,6 +104,7 @@ const Card1Design = () => (
 );
 
 const Card2Design = () => (
+  
   <div style={{ position: 'relative', width: '100%', height: '100%', background: 'linear-gradient(135deg, var(--growlio-surface-12) 0%, var(--growlio-surface-13) 100%)', overflow: 'hidden', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
     {/* Background decorative blobs */}
 
@@ -111,7 +112,7 @@ const Card2Design = () => (
     <div style={{ display: 'flex', gap: '15px', alignItems: 'center', position: 'relative', zIndex: 10, transform: 'scale(0.95)' }}>
       {/* Facebook Mockup */}
       <div style={{ width: '135px', backgroundColor: 'var(--growlio-surface-3)', borderRadius: '14px', padding: '10px', boxShadow: '0 10px 30px var(--growlio-ink-1)', display: 'flex', flexDirection: 'column', height: '320px', position: 'relative' }}>
-        
+
         {/* Floating FB Logo */}
         <div style={{ position: 'absolute', top: '-12px', left: '-12px', width: '32px', height: '32px', borderRadius: '50%', backgroundColor: 'var(--growlio-blue-2)', display: 'flex', justifyContent: 'center', alignItems: 'center', boxShadow: '0 4px 10px var(--growlio-blue-5)' }}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--growlio-surface-3)"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
@@ -136,10 +137,10 @@ const Card2Design = () => (
         {/* Button */}
         <Button variant="template" size="template" style={{ backgroundColor: 'var(--growlio-blue-2)', color: 'var(--growlio-surface-3)', border: 'none', borderRadius: '6px', padding: '6px', fontSize: '10px', fontWeight: 700, width: '100%', cursor: 'pointer' }}>Shop Now</Button>
       </div>
-      
+
       {/* Instagram Mockup (overlaps) */}
       <div style={{ width: '155px', backgroundColor: 'var(--growlio-surface-3)', borderRadius: '14px', padding: '10px', boxShadow: '0 20px 40px var(--growlio-ink-9)', display: 'flex', flexDirection: 'column', height: '360px', transform: 'translateY(-10px)', zIndex: 2, position: 'relative' }}>
-        
+
         {/* Floating Insta Logo */}
         <div style={{ position: 'absolute', top: '-14px', left: '-14px', width: '36px', height: '36px', borderRadius: '50%', background: 'linear-gradient(45deg, var(--growlio-gold-2) 0%, var(--growlio-coral-4) 25%, var(--growlio-coral-5) 50%, var(--growlio-coral-6) 75%, var(--growlio-pink-2) 100%)', display: 'flex', justifyContent: 'center', alignItems: 'center', boxShadow: '0 4px 10px var(--growlio-coral-8)' }}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--growlio-surface-3)" strokeWidth="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
@@ -167,7 +168,7 @@ const Card2Design = () => (
         {/* Button */}
         <Button variant="template" size="template" style={{ backgroundColor: 'var(--growlio-surface-11)', color: 'var(--growlio-ink-7)', border: 'none', borderRadius: '6px', padding: '6px', fontSize: '10px', fontWeight: 700, width: '100%', cursor: 'pointer' }}>Learn More</Button>
       </div>
-      
+
       {/* Stats Column */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', width: '130px' }}>
         <div style={{ backgroundColor: 'var(--growlio-surface-3)', borderRadius: '12px', padding: '12px', boxShadow: '0 10px 30px var(--growlio-ink-1)' }}>
@@ -188,13 +189,232 @@ const Card2Design = () => (
           <p style={{ fontSize: '10px', color: 'var(--growlio-blue-1)', margin: '0 0 4px 0', fontWeight: 600 }}>CTR</p>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <h4 style={{ fontSize: '18px', fontWeight: 800, margin: 0, color: 'var(--growlio-ink-8)' }}>3.6%</h4>
-            <span style={{ color: 'var(--growlio-green-5)', fontSize: '10px', fontWeight: 700 }}>↑ 28%</span>
+                        <span style={{ color: 'var(--growlio-green-5)', fontSize: '10px', fontWeight: 700 }}>↑ 28%</span>
           </div>
         </div>
       </div>
     </div>
   </div>
 );
+
+
+const LazyChatDesign = () => (
+  <div
+    style={{
+      width: '100%',
+      height: '100%',
+      minHeight: 0,
+      padding: '14px',
+      boxSizing: 'border-box',
+      background: 'linear-gradient(135deg, #F8EAF4, #EDE3F3)',
+      display: 'flex',
+      flexDirection: 'column',
+      gap: '10px',
+      overflow: 'hidden',
+    }}
+  >
+    {/* Top heading */}
+    <div
+      style={{
+        display: 'flex',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+      }}
+    >
+      <div>
+        <p style={{ margin: 0, fontSize: '13px', fontWeight: 800, color: '#263238' }}>
+          LazyChat AI
+        </p>
+        <p style={{ margin: '3px 0 0', fontSize: '9px', color: '#667085' }}>
+          Your 24/7 Customer Assistant
+        </p>
+      </div>
+
+      <div
+        style={{
+          background: '#DDF7EB',
+          color: '#16845D',
+          borderRadius: '20px',
+          padding: '6px 9px',
+          fontSize: '9px',
+          fontWeight: 800,
+        }}
+      >
+        ● ONLINE
+      </div>
+    </div>
+
+    {/* Main content */}
+    <div
+      style={{
+        display: 'flex',
+        flex: 1,
+        minHeight: 0,
+        gap: '10px',
+      }}
+    >
+      {/* Image area */}
+      <div
+        style={{
+          flex: 1.1,
+          minWidth: 0,
+          background: '#FFFFFF',
+          borderRadius: '13px',
+          padding: '10px',
+          display: 'flex',
+          flexDirection: 'column',
+          overflow: 'hidden',
+        }}
+      >
+        <div
+          style={{
+            flex: 1,
+            minHeight: 0,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            overflow: 'hidden',
+          }}
+        >
+          <img
+            src="/assets/lazychat.png"
+            alt="LazyChat AI automation assistant"
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'contain',
+            }}
+          />
+        </div>
+
+        <div
+          style={{
+            textAlign: 'center',
+            background: '#F0E8F5',
+            color: '#68458A',
+            borderRadius: '7px',
+            padding: '7px 4px',
+            fontSize: '9px',
+            fontWeight: 800,
+          }}
+        >
+          NEVER MISS A CUSTOMER
+        </div>
+      </div>
+
+      {/* Feature list */}
+      <div
+        style={{
+          flex: 1,
+          minWidth: 0,
+          background: '#FFFFFF',
+          borderRadius: '13px',
+          padding: '11px',
+          overflow: 'hidden',
+        }}
+      >
+        <p
+          style={{
+            margin: '0 0 12px',
+            fontSize: '11px',
+            fontWeight: 800,
+            color: '#263238',
+          }}
+        >
+          What LazyChat Does
+        </p>
+
+        {[
+          '24/7 Instant Replies',
+          'Answers Customer FAQs',
+          'Captures New Leads',
+          'Automates Follow-ups',
+          'Human Support Handoff',
+        ].map((item) => (
+          <div
+            key={item}
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '6px',
+              marginBottom: '12px',
+            }}
+          >
+            <span
+              style={{
+                width: '15px',
+                height: '15px',
+                flexShrink: 0,
+                borderRadius: '50%',
+                background: '#20A889',
+                color: '#FFFFFF',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                fontSize: '10px',
+                fontWeight: 800,
+              }}
+            >
+              ✓
+            </span>
+
+            <span
+              style={{
+                fontSize: '9px',
+                fontWeight: 600,
+                color: '#344054',
+                lineHeight: 1.3,
+              }}
+            >
+              {item}
+            </span>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    {/* Social media icons - keep all five */}
+    <div
+      style={{
+        background: '#FFFFFF',
+        borderRadius: '11px',
+        padding: '9px',
+        display: 'flex',
+        justifyContent: 'center',
+        alignItems: 'center',
+        gap: '13px',
+      }}
+    >
+      {[
+        { name: 'Instagram', color: '#D94685', icon: '◎' },
+        { name: 'Facebook', color: '#1877F2', icon: 'f' },
+        { name: 'TikTok', color: '#111111', icon: '♪' },
+        { name: 'LinkedIn', color: '#0A66C2', icon: 'in' },
+        { name: 'YouTube', color: '#FF0000', icon: '▶' },
+      ].map((social) => (
+        <div
+          key={social.name}
+          title={social.name}
+          style={{
+            width: '27px',
+            height: '27px',
+            borderRadius: '8px',
+            background: social.color,
+            color: '#FFFFFF',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            fontSize: social.name === 'LinkedIn' ? '11px' : '15px',
+            fontWeight: 900,
+          }}
+        >
+          {social.icon}
+        </div>
+      ))}
+    </div>
+  </div>
+);
+
 
 const Card3Design = () => (
   <div style={{ position: 'relative', width: '100%', height: '100%', background: 'linear-gradient(135deg, var(--growlio-surface-6) 0%, var(--growlio-surface-8) 100%)', overflow: 'hidden', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
@@ -300,13 +520,13 @@ const Card4Design = () => (
 
     {/* Center iPhone Mockup */}
     <div style={{ width: '190px', height: '390px', backgroundColor: 'var(--growlio-ink-7)', borderRadius: '32px', padding: '8px', boxShadow: '0 25px 50px var(--growlio-ink-11)', display: 'flex', flexDirection: 'column', zIndex: 10, position: 'relative', border: '2px solid var(--growlio-blue-4)' }}>
-      
+
       {/* iPhone Notch */}
       <div style={{ position: 'absolute', top: '8px', left: '50%', transform: 'translateX(-50%)', width: '80px', height: '18px', backgroundColor: 'var(--growlio-ink-7)', borderBottomLeftRadius: '12px', borderBottomRightRadius: '12px', zIndex: 20 }}></div>
 
       <div style={{ flex: 1, backgroundColor: 'var(--growlio-surface-15)', borderRadius: '24px', position: 'relative', overflow: 'hidden' }}>
         <img src={ugc2} style={{ width: '100%', height: '100%', objectFit: 'cover' }} alt="center content" />
-        
+
         {/* Play Button */}
         <div style={{ position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%, -50%)', width: '44px', height: '44px', borderRadius: '50%', border: '2px solid white', backgroundColor: 'var(--growlio-ink-10)', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--growlio-surface-3)"><path d="M5 3l14 9-14 9V3z"/></svg>
@@ -361,8 +581,309 @@ const Card4Design = () => (
 
   </div>
 );
-
 const Services = () => {
+
+
+const WebsiteGrowthDesign = () => (
+  <div
+    className="website-growth-design"
+    style={{
+      width: '100%',
+      height: '100%',
+      minHeight: 0,
+      boxSizing: 'border-box',
+      padding: '24px 16px',
+      background: '#84C8E8',
+      display: 'flex',
+      flexDirection: 'column',
+      justifyContent: 'center',
+      gap: '18px',
+      overflow: 'hidden',
+      position: 'relative',
+    }}
+  >
+    <style>
+      {`
+        @media (min-width: 769px) {
+          .website-growth-design {
+            zoom: 1.25;
+          }
+        }
+
+        @media (max-width: 768px) {
+          .website-growth-design {
+            zoom: 1;
+          }
+
+          .website-growth-design .website-growth-badge {
+            display: none !important;
+          }
+        }
+      `}
+    </style>
+
+    {/* Website growth icon and label */}
+    <div
+      className="website-growth-badge"
+      style={{
+        position: 'absolute',
+        top: '14px',
+        right: '14px',
+        display: 'flex',
+        alignItems: 'center',
+        gap: '6px',
+        background: '#FFFFFF',
+        color: '#034E47',
+        borderRadius: '30px',
+        padding: '8px 12px',
+        fontSize: '10px',
+        fontWeight: 800,
+        boxShadow: '0 4px 12px rgba(3,78,71,0.10)',
+      }}
+    >
+      <span style={{ fontSize: '15px' }}>↗</span>
+      WEBSITE GROWTH
+    </div>
+
+    {/* Three website previews */}
+    <div
+      style={{
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: '9px',
+        width: '100%',
+        marginTop: '22px',
+      }}
+    >
+      {/* 1. E-commerce website */}
+      <div
+        style={{
+          flex: 1,
+          minWidth: 0,
+          height: '190px',
+          background: '#FFFFFF',
+          borderRadius: '10px',
+          padding: '8px',
+          boxSizing: 'border-box',
+          boxShadow: '0 8px 18px rgba(3,78,71,0.13)',
+          transform: 'rotate(-2deg)',
+          overflow: 'hidden',
+        }}
+      >
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
+          <div style={{ fontSize: '8px', fontWeight: 900, color: '#034E47' }}>SHOPIFY</div>
+          <div style={{ fontSize: '9px', color: '#034E47' }}>🛒</div>
+        </div>
+
+        <div
+          style={{
+            height: '57px',
+            background: '#E9F2EA',
+            borderRadius: '5px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            fontSize: '19px',
+          }}
+        >
+          👟
+        </div>
+
+        <div style={{ fontSize: '9px', fontWeight: 800, color: '#173C35', marginTop: '7px' }}>
+          New Collection
+        </div>
+
+        <div style={{ fontSize: '7px', color: '#82918B', marginTop: '3px' }}>
+          Discover our latest products
+        </div>
+
+        <div style={{ display: 'flex', gap: '5px', marginTop: '8px' }}>
+          <div style={{ flex: 1, height: '27px', background: '#F0E6D8', borderRadius: '4px' }} />
+          <div style={{ flex: 1, height: '27px', background: '#E3EDF7', borderRadius: '4px' }} />
+        </div>
+
+        <div
+          style={{
+            marginTop: '7px',
+            background: '#034E47',
+            color: '#FFFFFF',
+            textAlign: 'center',
+            padding: '6px 2px',
+            borderRadius: '4px',
+            fontSize: '7px',
+            fontWeight: 800,
+          }}
+        >
+          SHOP NOW
+        </div>
+      </div>
+
+      {/* 2. Business website */}
+      <div
+        style={{
+          flex: 1.15,
+          minWidth: 0,
+          height: '215px',
+          background: '#FFFFFF',
+          borderRadius: '10px',
+          padding: '9px',
+          boxSizing: 'border-box',
+          boxShadow: '0 12px 24px rgba(3,78,71,0.18)',
+          zIndex: 2,
+          overflow: 'hidden',
+        }}
+      >
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
+          <div style={{ fontSize: '8px', fontWeight: 900, color: '#034E47' }}>YOUR BRAND</div>
+
+          <div style={{ display: 'flex', gap: '3px' }}>
+            <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: '#034E47' }} />
+            <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: '#034E47' }} />
+            <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: '#034E47' }} />
+          </div>
+        </div>
+
+        <div
+          style={{
+            height: '75px',
+            borderRadius: '5px',
+            background: 'linear-gradient(135deg, #034E47, #397F72)',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'center',
+            alignItems: 'center',
+            color: '#FFFFFF',
+            textAlign: 'center',
+            padding: '5px',
+            boxSizing: 'border-box',
+          }}
+        >
+          <div style={{ fontSize: '12px', fontWeight: 900, lineHeight: 1.2 }}>
+            GROW YOUR
+            <br />
+            BUSINESS
+          </div>
+
+          <div style={{ fontSize: '6px', marginTop: '5px', opacity: 0.85 }}>
+            Professional digital solutions
+          </div>
+        </div>
+
+        <div style={{ height: '6px', width: '90%', background: '#DCE8E4', borderRadius: '5px', marginTop: '10px' }} />
+        <div style={{ height: '6px', width: '65%', background: '#E9EFED', borderRadius: '5px', marginTop: '5px' }} />
+
+        <div
+          style={{
+            marginTop: '10px',
+            background: '#034E47',
+            color: '#FFFFFF',
+            borderRadius: '4px',
+            padding: '7px',
+            textAlign: 'center',
+            fontSize: '7px',
+            fontWeight: 800,
+          }}
+        >
+          GET STARTED
+        </div>
+      </div>
+
+      {/* 3. Landing page */}
+      <div
+        style={{
+          flex: 1,
+          minWidth: 0,
+          height: '190px',
+          background: '#FFFFFF',
+          borderRadius: '10px',
+          padding: '8px',
+          boxSizing: 'border-box',
+          boxShadow: '0 8px 18px rgba(3,78,71,0.13)',
+          transform: 'rotate(2deg)',
+          overflow: 'hidden',
+        }}
+      >
+        <div style={{ fontSize: '8px', fontWeight: 900, color: '#A45B35', marginBottom: '8px' }}>
+          LAUNCH YOUR IDEA
+        </div>
+
+        <div
+          style={{
+            height: '65px',
+            borderRadius: '5px',
+            background: '#F6E9DB',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'center',
+            alignItems: 'center',
+            textAlign: 'center',
+            padding: '5px',
+            boxSizing: 'border-box',
+          }}
+        >
+          <div style={{ fontSize: '11px', fontWeight: 900, color: '#75472F' }}>
+            MAKE IT
+            <br />
+            HAPPEN.
+          </div>
+
+          <div style={{ fontSize: '6px', color: '#9A725A', marginTop: '3px' }}>
+            Turn visitors into customers
+          </div>
+        </div>
+
+        <div style={{ height: '6px', width: '85%', background: '#E8E2DC', borderRadius: '5px', marginTop: '9px' }} />
+        <div style={{ height: '6px', width: '60%', background: '#EFEAE5', borderRadius: '5px', marginTop: '5px' }} />
+
+        <div
+          style={{
+            marginTop: '10px',
+            background: '#C77A43',
+            color: '#FFFFFF',
+            borderRadius: '4px',
+            padding: '7px 3px',
+            textAlign: 'center',
+            fontSize: '7px',
+            fontWeight: 800,
+          }}
+        >
+          GET YOUR OFFER
+        </div>
+      </div>
+    </div>
+
+    {/* Website type labels */}
+    <div
+      style={{
+        display: 'flex',
+        justifyContent: 'center',
+        alignItems: 'center',
+        gap: '7px',
+        flexWrap: 'wrap',
+      }}
+    >
+      {['E-commerce', 'Business Websites', 'Landing Pages'].map((label) => (
+        <div
+          key={label}
+          style={{
+            background: 'rgba(255,255,255,0.90)',
+            color: '#034E47',
+            borderRadius: '20px',
+            padding: '6px 9px',
+            fontSize: '8px',
+            fontWeight: 800,
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {label}
+        </div>
+      ))}
+    </div>
+  </div>
+);
+
+
   const [scale, setScale] = useState(1);
   const targetRef = useRef<HTMLDivElement>(null);
 
@@ -395,19 +916,15 @@ const Services = () => {
     offset: ["start start", "end end"]
   });
 
-  // Card 1 is static (or slightly offset if we wanted, but static is fine).
+  // Cards enter one after another across the six-card scroll section.
   const y1 = 0;
-  
-  // Card 2 comes up between 0% and 33% of the scroll
-  const y2 = useTransform(scrollYProgress, [0, 0.33], [1200, 20]);
-  
-  // Card 3 comes up between 33% and 66% of the scroll
-  const y3 = useTransform(scrollYProgress, [0.33, 0.66], [1200, 40]);
-  
-  // Card 4 comes up between 66% and 99% of the scroll
-  const y4 = useTransform(scrollYProgress, [0.66, 0.99], [1200, 60]);
+  const y2 = useTransform(scrollYProgress, [0, 0.2], [1200, 20]);
+  const y3 = useTransform(scrollYProgress, [0.2, 0.4], [1200, 40]);
+  const y4 = useTransform(scrollYProgress, [0.4, 0.6], [1200, 60]);
+  const y5 = useTransform(scrollYProgress, [0.6, 0.8], [1200, 80]);
+  const y6 = useTransform(scrollYProgress, [0.8, 1], [1200, 100]);
 
-  const cardYs = [y1, y2, y3, y4];
+  const cardYs = [y1, y2, y3, y4, y5, y6];
 
   const cards = [
     {
@@ -415,7 +932,7 @@ const Services = () => {
       badgeBg: 'var(--growlio-coral-17)',
       title: 'Social Media Strategy',
       desc: 'Build a clear social media strategy that puts your brand in front of the right audience. We combine audience insights.',
-      badges: ['Audit', 'Positioning', 'Contents Pillar', 'Campaign Roadmap'],
+      badges: ['Social Media Strategy', 'Audience Research', 'Content Planning', 'Brand Positioning'],
       icon: (
         <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--growlio-surface-21)" strokeWidth="1.5">
           <circle cx="12" cy="12" r="10" />
@@ -431,7 +948,7 @@ const Services = () => {
       badgeBg: 'var(--growlio-violet-8)',
       title: 'Paid Social Ads',
       desc: 'Reach the right people with targeted social campaigns designed to increase visibility, engagement, leads, and conversions.',
-      badges: ['Meta Ads', 'Campaign Strategy', 'Performance Tracking'],
+      badges: ['Facebook Ads', 'Instagram Ads', 'Meta Ads', 'Campaign Optimization'],
       icon: (
         <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--growlio-surface-21)" strokeWidth="1.5">
           <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
@@ -444,7 +961,7 @@ const Services = () => {
       badgeBg: 'var(--growlio-pink-6)',
       title: 'Content Creation',
       desc: 'Create scroll-stopping content that captures attention, communicates your brand story, and keeps your audience engaged.',
-      badges: ['Creative Design', 'Social Posts', 'Brand Content'],
+      badges: ['Creative Design', 'Social Media Posts', 'Brand Content'],
       icon: (
         <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--growlio-surface-21)" strokeWidth="1.5">
           <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
@@ -459,7 +976,7 @@ const Services = () => {
       badgeBg: 'var(--growlio-green-11)',
       title: 'UGC & Video Content',
       desc: 'Turn real stories and engaging videos into authentic content that builds trust and makes your brand more relatable.',
-      badges: ['Audit', 'UGC Videos', 'Reels', 'Short-Form Video'],
+     badges: ['UGC Videos', 'Instagram Reels', 'TikTok Videos', 'Video Content'],
       icon: (
         <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--growlio-surface-21)" strokeWidth="1.5">
           <polygon points="23 7 16 12 23 17 23 7" />
@@ -467,6 +984,34 @@ const Services = () => {
         </svg>
       ),
       rightSide: <Card4Design />
+    },
+    {
+      bgColor: '#3194D9',
+      badgeBg: 'var(--growlio-blue-3)',
+      title: 'Landing Page & Website Development',
+      desc: 'Build a professional, responsive website or landing page that presents your business clearly and helps turn visitors into customers.',
+     badges: ['Business Websites', 'Landing Pages', 'E-commerce Websites', 'Responsive Design'],
+      icon: (
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--growlio-surface-21)" strokeWidth="1.5">
+          <rect x="2" y="3" width="20" height="14" rx="2" />
+          <path d="M8 21h8M12 17v4M2 7h20" />
+        </svg>
+      ),
+      rightSide: <WebsiteGrowthDesign />
+    },
+    {
+bgColor: '#9C4A36',
+badgeBg: '#843D2D',
+      title: 'AI Automation & Business Growth',
+      desc: 'Make everyday business tasks easier with AI chatbots, automated customer support, lead capture, and smarter workflows.',
+     badges: ['AI Chatbots', 'WhatsApp Automation', 'Lead Capture', 'Workflow Automation'],
+      icon: (
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--growlio-surface-21)" strokeWidth="1.5">
+          <rect x="4" y="7" width="16" height="13" rx="2" />
+          <path d="M9 7V4h6v3M9 13h.01M15 13h.01M9 17h6M12 1v3" />
+        </svg>
+      ),
+     rightSide: <LazyChatDesign />
     }
   ];
 
@@ -489,7 +1034,7 @@ const Services = () => {
               hidden: {}
             }}
           >
-            {"Everything Your Brand Needs to Grow on Social".split(" ").map((word, i, arr) => (
+            {"Digital Marketing & Growth Services".split(" ").map((word, i, arr) => (
               <React.Fragment key={i}>
                 <span style={{ overflow: 'hidden', display: 'inline-flex', verticalAlign: 'bottom' }}>
                   <motion.span
@@ -511,7 +1056,7 @@ const Services = () => {
             viewport={{ once: false, amount: 0.5 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            From strategy to content and campaigns, we create social media solutions that help your brand reach more people, build stronger connections, and drive real results.
+            AdNest helps businesses in Bangladesh and worldwide grow through strategic digital marketing, professional website development, creative content, and AI-powered automation.
           </motion.p>
         </div>
 
@@ -541,10 +1086,7 @@ const Services = () => {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
                 <motion.h3 
                   style={{ fontFamily: 'var(--font-sans)', fontWeight: 700, fontSize: '28px', margin: 0, lineHeight: '32px' }}
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: false, amount: 0.5 }}
-                  variants={{
+                                    variants={{
                     visible: { transition: { staggerChildren: 0.05 } },
                     hidden: {}
                   }}
@@ -602,7 +1144,7 @@ const Services = () => {
     <div ref={targetRef} style={styles['scrollTrack']}>
       <div style={styles['stickyWindow']}>
         <div style={{ ...styles['container'], transform: `scale(${scale})` }}>
-          
+
           {/* Header Section */}
           <div style={styles['headerFrame']}>
 
@@ -617,7 +1159,7 @@ const Services = () => {
                   hidden: {}
                 }}
               >
-                {"Everything Your Brand Needs to Grow on Social".split(" ").map((word, i, arr) => (
+                {"Digital Marketing & Business Growth Services".split(" ").map((word, i, arr) => (
                   <React.Fragment key={i}>
                     <span style={{ overflow: 'hidden', display: 'inline-flex', verticalAlign: 'bottom' }}>
                       <motion.span
@@ -639,7 +1181,7 @@ const Services = () => {
                 viewport={{ once: false, amount: 0.5 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
-                From strategy to content and campaigns, we create social media solutions that help your brand reach more people, build stronger connections, and drive real results.
+               AdNest helps businesses in Bangladesh and worldwide grow through strategic digital marketing, professional website development, creative content, and AI-powered automation.
               </motion.p>
             </div>
           </div>
@@ -659,7 +1201,10 @@ const Services = () => {
                 <div style={styles['cardIcon']}>
                   {card.icon}
                 </div>
-                <div style={styles['cardContent']}>
+                <div style={{
+  ...styles['cardContent'],
+  ...(idx >= 4 ? { top: '195px' } : {})
+}}>
                   <div style={styles['cardTextGroup']}>
                     <motion.h3 
                       style={styles['cardTitle']}
@@ -727,14 +1272,14 @@ const Services = () => {
 const styles = {
   scrollTrack: {
     width: '100%',
-    height: '400vh',
+    height: '600vh',
     backgroundColor: 'var(--growlio-surface-1)',
     position: 'relative',
   },
   stickyWindow: {
     position: 'sticky',
     top: 0,
-    width: '100%',
+        width: '100%',
     height: '100vh',
     display: 'flex',
     justifyContent: 'center',
@@ -876,14 +1421,14 @@ const styles = {
     color: 'var(--growlio-surface-21)',
     margin: 0,
   },
-  badgesRow: {
-    display: 'flex',
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: '8px',
-    width: '100%',
-    flexWrap: 'wrap',
-  },
+badgesRow: {
+  display: 'flex',
+  flexDirection: 'row',
+  alignItems: 'center',
+  gap: '8px',
+  width: '100%',
+  flexWrap: 'nowrap',
+},
   badge: {
     display: 'flex',
     flexDirection: 'row',

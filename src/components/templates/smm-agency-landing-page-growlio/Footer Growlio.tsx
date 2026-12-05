@@ -135,23 +135,52 @@ const socialIcons = [
               <div className="footer-col" style={{ position: 'relative' }}>
                 <h4 className="col-title" style={{ fontSize: '16px' }}>Navigation</h4>
                 <div className="col-links">
-                  {['Work', 'Services', 'About Us', 'Process'].map((item, idx) => (
-                    <div key={idx} className="link-item">
-                      <div className="link-dot"></div><p className="link-text" style={{ fontSize: '14px' }}>{item}</p>
-                    </div>
-                  ))}
+{[
+  { name: 'Work', id: 'case-studies' },
+  { name: 'Services', id: 'our-services' },
+  { name: 'About Us', id: 'about-us' },
+  { name: 'Process', id: 'our-process' },
+].map((item, idx) => (
+  <div
+    key={idx}
+    className="link-item"
+    onClick={() => {
+      document.getElementById(item.id)?.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
+      });
+    }}
+    style={{ cursor: 'pointer' }}
+  >
+    <div className="link-dot"></div>
+    <p className="link-text" style={{ fontSize: '14px' }}>
+      {item.name}
+    </p>
+  </div>
+))}
                 </div>
               </div>
 
               <div className="footer-col" style={{ position: 'relative' }}>
                 <h4 className="col-title" style={{ fontSize: '16px' }}>Services</h4>
-                <div className="col-links">
-                  {['Brand Identity', 'Website Design', 'Social Media Design', 'Product Design'].map((item, idx) => (
-                    <div key={idx} className="link-item">
-                      <div className="link-dot"></div><p className="link-text" style={{ fontSize: '14px' }}>{item}</p>
-                    </div>
-                  ))}
-                </div>
+<div className="col-links">
+  {['Social Media Marketing', 'Website Development', 'Content Creation', 'AI Automation'].map((item, idx) => (
+    <div
+      key={idx}
+      className="link-item"
+      onClick={() =>
+        document.getElementById('our-services')?.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start',
+        })
+      }
+      style={{ cursor: 'pointer' }}
+    >
+      <div className="link-dot"></div>
+      <p className="link-text" style={{ fontSize: '14px' }}>{item}</p>
+    </div>
+  ))}
+</div>
               </div>
               
               <div className="footer-col" style={{ position: 'relative' }}>
@@ -169,7 +198,7 @@ const socialIcons = [
                 <h4 className="col-title" style={{ fontSize: '16px' }}>ADNEST BD</h4>
                 <div className="company-info" style={{ width: '100%' }}>
                   <p className="company-text" style={{ fontSize: '14px', lineHeight: '20px' }}>Websites, web apps & custom software built for ambitious businesses.</p>
-                  <p className="company-text" style={{ fontSize: '14px', marginTop: '10px' }}>124 9th St, Brooklyn, NY</p>
+                  <p className="company-text" style={{ fontSize: '14px', marginTop: '10px' }}>Comilla 3500, Bangladesh</p>
                 </div>
               </div>
             </div>
@@ -179,10 +208,10 @@ const socialIcons = [
                 <path d="M33 0L64.1769 30.5L33 61L1.82309 30.5L33 0Z" fill="var(--growlio-surface-24)"/>
                 <path d="M33 13.725L49.5 30.5L33 47.275L16.5 30.5L33 13.725Z" fill="var(--growlio-green-1)"/>
               </svg>
-              <h2 className="logo-text" style={{ fontSize: '36px' }}>ADNEST</h2>
+             <h2 className="logo-text" style={{ fontSize: '36px', fontFamily: 'var(--font-display)' }}>ADNEST</h2>
             </div>
             
-            <p className="copyright" style={{ position: 'relative', left: 'auto', top: 'auto', transform: 'none', textAlign: 'center', marginTop: '20px', fontSize: '14px' }}>© 2026 SMM Agency. All Rights Reserved.</p>
+            <p className="copyright" style={{ position: 'relative', left: 'auto', top: 'auto', transform: 'none', textAlign: 'center', marginTop: '20px', fontSize: '14px' }}>© 2024 AdNest BD. All Rights Reserved.</p>
           </div>
         </div>
       ) : (
@@ -295,12 +324,25 @@ const socialIcons = [
           >
             <h4 className="col-title">Navigation</h4>
             <div className="col-links">
-              {['Work', 'Services', 'About Us', 'Process'].map((item, idx) => (
-                <div key={idx} className="link-item">
-                  <div className="link-dot"></div>
-                  <p className="link-text">{item}</p>
-                </div>
-              ))}
+{[
+  { name: 'Work', id: 'case-studies' },
+  { name: 'Services', id: 'our-services' },
+  { name: 'About Us', id: 'about-us' },
+  { name: 'Process', id: 'our-process' }
+].map((item, idx) => (
+  <div
+    key={idx}
+    className="link-item"
+    onClick={() => document.getElementById(item.id)?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start'
+    })}
+    style={{ cursor: 'pointer' }}
+  >
+    <div className="link-dot"></div>
+    <p className="link-text" style={{ fontSize: '14px' }}>{item.name}</p>
+  </div>
+))}
             </div>
           </motion.div>
 
@@ -313,9 +355,9 @@ const socialIcons = [
               visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
             }}
           >
-            <h4 className="col-title">@ CAPRIX 2024</h4>
+            <h4 className="col-title">ADNEST BD</h4>
             <div className="company-info">
-              <p className="company-text">Websites, web apps & custom software built for ambitious businesses.</p>
+              <p className="company-text">AdNest helps businesses grow through social media marketing, professional website development, and AI-powered business automation.</p>
               <p className="company-text" style={{ marginTop: '10px' }}>Comilla 3500, Bangladesh</p>
             </div>
           </motion.div>
@@ -350,14 +392,24 @@ const socialIcons = [
             }}
           >
             <h4 className="col-title">Services</h4>
-            <div className="col-links">
-              {['Brand Identity', 'Website Design', 'Social Media Design', 'Product Design'].map((item, idx) => (
-                <div key={idx} className="link-item">
-                  <div className="link-dot"></div>
-                  <p className="link-text">{item}</p>
-                </div>
-              ))}
-            </div>
+<div className="col-links">
+  {['Social Media Marketing', 'Website Development', 'Content Creation', 'AI Automation'].map((item, idx) => (
+    <div
+      key={idx}
+      className="link-item"
+      onClick={() =>
+        document.getElementById('our-services')?.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start',
+        })
+      }
+      style={{ cursor: 'pointer' }}
+    >
+      <div className="link-dot"></div>
+      <p className="link-text">{item}</p>
+    </div>
+  ))}
+</div>
           </motion.div>
         </motion.div>
 
@@ -372,7 +424,7 @@ const socialIcons = [
             <path d="M33 0L64.1769 30.5L33 61L1.82309 30.5L33 0Z" fill="var(--growlio-surface-24)"/>
             <path d="M33 13.725L49.5 30.5L33 47.275L16.5 30.5L33 13.725Z" fill="var(--growlio-green-1)"/>
           </svg>
-          <h2 className="logo-text">ADNEST</h2>
+          <h2 className="logo-text" style={{ fontFamily: 'var(--font-display)' }}>ADNEST</h2>
         </motion.div>
 
         <motion.p 

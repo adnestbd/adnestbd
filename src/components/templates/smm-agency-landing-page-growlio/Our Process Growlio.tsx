@@ -772,7 +772,7 @@ const Process = () => {
             viewport={{ once: false, amount: 0.5 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            Explore how we help brands turn creative ideas and smart social strategies into measurable results.
+            Discover how AdNest uses digital marketing strategy, social media management, content creation, and targeted campaigns to help businesses increase brand awareness and achieve measurable online growth.
           </motion.p>
         </div>
 
@@ -924,7 +924,7 @@ const Process = () => {
               viewport={{ once: false, amount: 0.5 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              Explore how we help brands turn creative ideas and smart social strategies into measurable results.
+              Discover how AdNest uses digital marketing strategy, social media management, content creation, and targeted campaigns to help businesses increase brand awareness and achieve measurable online growth.
             </motion.p>
           </div>
         </div>

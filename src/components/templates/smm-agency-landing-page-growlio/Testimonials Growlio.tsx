@@ -8,18 +8,20 @@ import { motion, AnimatePresence } from 'framer-motion';
 const Testimonials = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
-  const avatars = [
-    { id: '61', bg: '/assets/11.png', text: '"Professional and reliable service."', fontSize: '24px' },
-    { id: '62', bg: '/assets/12.png', text: '"Great experience working together."', fontSize: '26px' },
-    { id: '63', bg: '/assets/13.png', text: '"Creative ideas and excellent support."', fontSize: '20px' },
-    { id: '64', bg: '/assets/14.png', text: '"They understood our business needs."', fontSize: '16px' },
-    { id: '65', bg: '/assets/15.png', text: '"A smooth and professional experience."', fontSize: '16px' },
-    { id: '66', bg: '/assets/16.png', text: '"Great communication throughout."', fontSize: '16px' },
-    { id: '67', bg: '/assets/17.png', text: '"Modern design and attention to detail."', fontSize: '16px' },
-    { id: '68', bg: '/assets/18.png', text: '"Easy to work with and responsive."', fontSize: '14px' },
-    { id: '69', bg: '/assets/19.webp', text: '"A positive experience for our business."', fontSize: '14px' },
-    { id: '70', bg: '/assets/20.png', text: '"Professional work and great collaboration."', fontSize: '12px' }
-  ];
+
+const avatars = [
+  { id: '61', bg: '/assets/11.png', text: '"We wanted more people to know about Urban Thread. AdNest helped us plan a brand awareness campaign targeting the right audience. Really liked the work."', fontSize: '24px' },
+  { id: '62', bg: '/assets/12.png', text: '"Our social media page for Bloom Beauty was not getting much attention. The new content and social media strategy made the page feel much more active."', fontSize: '26px' },
+  { id: '63', bg: '/assets/13.png', text: '"We needed a proper website for Northstar Traders. AdNest understood our business and created a design that feels right for our brand."', fontSize: '20px' },
+  { id: '64', bg: '/assets/14.png', text: '"For Distro House, we wanted to reach more local customers. AdNest helped us plan a targeted local audience campaign. That was exactly what we needed."', fontSize: '16px' },
+  { id: '65', bg: '/assets/15.png', text: '"The videos created for Crave Kitchen gave our social pages a fresh look. The ideas were creative, and the team was easy to work with."', fontSize: '16px' },
+  { id: '66', bg: '/assets/16.png', text: '"We asked AdNest to improve social media marketing for FitZone. They came up with a clear content plan and understood the audience we wanted to reach."', fontSize: '16px' },
+  { id: '67', bg: '/assets/17.png', text: '"Our old website for Nova Interiors felt outdated. The new website design looks cleaner and makes it easier for visitors to explore our work."', fontSize: '16px' },
+  { id: '68', bg: '/assets/18.png', text: '"At QuickCart, we were spending too much time answering the same questions. The AI automation workflow made handling customer enquiries easier."', fontSize: '14px' },
+  { id: '69', bg: '/assets/19.webp', text: '"We wanted a stronger online presence for GreenLeaf Organics. AdNest helped us bring our website and digital marketing efforts together."', fontSize: '14px' },
+  { id: '70', bg: '/assets/20.png', text: '"Working with AdNest on our digital marketing strategy for PixelCraft was a good experience. They listened to our ideas and kept things straightforward."', fontSize: '12px' }
+];
+
 
   const activeReview = avatars[activeIndex];
 
@@ -79,7 +81,7 @@ const Testimonials = () => {
             hidden: {}
           }}
         >
-          {"What Our Clients Say".split(" ").map((word, i, arr) => (
+         {"What Our Clients Say About AdNest".split(" ").map((word, i, arr) => (
             <React.Fragment key={i}>
               <span
                 style={{
@@ -121,7 +123,7 @@ const Testimonials = () => {
           viewport={{ once: false, amount: 0.5 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          We work closely with ambitious brands to create social strategies that make a real difference. Here’s what some of our clients say about working with us.
+          Discover how AdNest helps businesses strengthen their online presence through digital marketing strategy, creative content, and performance-focused solutions.
         </motion.p>
       </div>
 
@@ -236,7 +238,7 @@ const Testimonials = () => {
                 letterSpacing: '-0.7px',
               }}
             >
-              What our users are saying
+              What Our Clients Say About AdNest
             </h3>
 
             <p
@@ -247,7 +249,7 @@ const Testimonials = () => {
                 margin: 0,
               }}
             >
-              Our platform has delivered consistent and measurable improvements for professionals across various industries.
+              Client feedback on our digital marketing, creative content, and business growth services.
             </p>
           </div>
 

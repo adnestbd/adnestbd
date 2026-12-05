@@ -129,7 +129,7 @@ const Whychooseus = () => {
               hidden: {}
             }}
           >
-            {"Social Strategy Built Around Your Growth".split(" ").map((word, i, arr) => (
+            {"Why Choose AdNest for Digital Marketing and Growth".split(" ").map((word, i, arr) => (
               <React.Fragment key={i}>
                 <span style={{ overflow: 'hidden', display: 'inline-flex', verticalAlign: 'bottom' }}>
                   <motion.span
@@ -152,7 +152,7 @@ const Whychooseus = () => {
             viewport={{ once: false, amount: 0.5 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            We combine creative thinking, smart strategy, and data-driven insights to help your brand stand out, connect with the right audience, and grow consistently.
+            AdNest combines digital marketing strategy, creative content, and data-driven insights to help businesses build brand awareness, reach the right audience, and achieve sustainable online growth.
           </motion.p>
         </div>
 
@@ -199,7 +199,7 @@ const Whychooseus = () => {
           viewport={{ once: false, amount: 0.5 }}
           transition={{ duration: 0.6 }}
         >
-          We combine smart social strategies, creative content, and performance-driven campaigns to help brands stand out online. Every decision is shaped around your audience, your goals, and measurable growth.
+          AdNest helps businesses grow through strategic digital marketing, engaging content, and performance-focused campaigns. We focus on building brand visibility, reaching the right customers, and generating measurable business results
         </motion.p>
 
         {/* CTA Button */}
@@ -262,7 +262,7 @@ const Whychooseus = () => {
                 hidden: {}
               }}
             >
-              {"Social Strategy Built Around Your Growth".split(" ").map((word, i, arr) => (
+              {"Why Choose AdNest for Digital Marketing and Growth".split(" ").map((word, i, arr) => (
                 <React.Fragment key={i}>
                   <span style={{ overflow: 'hidden', display: 'inline-flex', verticalAlign: 'bottom' }}>
                     <motion.span
@@ -284,7 +284,7 @@ const Whychooseus = () => {
               viewport={{ once: false, amount: 0.5 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              We combine creative thinking, smart strategy, and data-driven insights to help your brand stand out, connect with the right audience, and grow consistently.
+              AdNest combines digital marketing strategy, creative content, and data-driven insights to help businesses build brand awareness, reach the right audience, and achieve sustainable online growth.
             </motion.p>
           </div>
         </div>
@@ -348,7 +348,7 @@ const Whychooseus = () => {
           viewport={{ once: false, amount: 0.5 }}
           transition={{ duration: 0.6 }}
         >
-          We combine smart social strategies, creative content, and performance-driven campaigns to help brands stand out online. Every decision is shaped around your audience, your goals, and measurable growth.
+          AdNest helps businesses grow through strategic digital marketing, engaging content, and performance-focused campaigns. We focus on building brand visibility, reaching the right customers, and generating measurable business results.
         </motion.p>
 
       </div>

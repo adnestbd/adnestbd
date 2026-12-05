@@ -582,7 +582,7 @@ boxShadow: `
               hidden: {}
             }}
           >
-            {"We help brands grow on social media with creative content, strategic campaigns, and data-driven marketing that turns followers into customers.".split(" ").map((word, i, arr) => (
+            {"AdNest is a digital marketing agency in Bangladesh helping businesses grow through strategic marketing, professional website development, and AI-powered business automation.".split(" ").map((word, i, arr) => (
               <React.Fragment key={i}>
                 <span style={{ overflow: 'hidden', display: 'inline-flex', verticalAlign: 'top' }}>
                   <motion.span

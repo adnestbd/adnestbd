@@ -465,8 +465,7 @@ const About = () => {
                 viewport={{ once: false, amount: 0.15 }}
                 transition={{ duration: 0.7 }}
               >
-                Our collective experiences are what led us to
-                a moment of objection.
+              A Digital Growth Partner for Ambitious Businesses.
               </motion.h2>
 
               <div className="adnest-about-paragraphs">
@@ -476,16 +475,15 @@ const About = () => {
                   viewport={{ once: false, amount: 0.15 }}
                   transition={{ duration: 0.6, delay: 0.1 }}
                 >
-                  A realization that creative work can be sharper,
-                  bolder, and more human. We believe that art can
-                  be functional and strategy can be beautiful.
-                  That every challenge can be solved through
-                  collaboration and research with a phenomenon
-                  called “thinking before you speak.” And while
-                  we’re thinking, we’re listening to the world
-                  around us. We soak up trends, ideas, and all
-                  the feels, immersing ourselves in art, because
-                  that’s what we make.
+
+AdNest is built on the belief that great digital
+experiences combine creativity, strategy, and
+technology. We turn business challenges into
+meaningful digital solutions through research,
+thoughtful planning, and creative execution.
+We focus on practical solutions that strengthen
+brand identity, improve online visibility, and create
+lasting connections between businesses and customers.
                 </motion.p>
 
                 <motion.p
@@ -494,13 +492,13 @@ const About = () => {
                   viewport={{ once: false, amount: 0.15 }}
                   transition={{ duration: 0.6, delay: 0.2 }}
                 >
-                  Our studio finds power in culture and those
-                  who want to redefine it. Real people and voices
-                  that don’t sound the same. Because once the
-                  minds behind the work become different, the
-                  work will follow. We believe that equal
-                  representation is our resilience, and the
-                  guiding force for everything we do.
+As a digital marketing agency serving businesses
+in Bangladesh and worldwide, AdNest helps brands
+build a stronger online presence and reach the right
+audience. Our services include social media marketing,
+website development, and AI-powered business
+automation — designed to improve visibility, generate
+leads, and support sustainable business growth.
                 </motion.p>
               </div>
             </div>

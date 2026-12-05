@@ -8,8 +8,8 @@ const FAQ = () => {
 
   const faqs = [
     {
-      question: 'What does an SMM agency do?',
-      answer: 'We manage and grow your social media presence through strategy, content, advertising, community management, and performance tracking.'
+      question: 'What does a social media marketing agency do?',
+      answer: 'AdNest helps businesses grow their online presence through social media strategy, content creation, paid advertising, community management, and performance tracking.'
     },
     {
       question: 'Which social platforms do you work with?',
@@ -88,7 +88,7 @@ const FAQ = () => {
                 hidden: {}
               }}
             >
-              {"Everything You Need to Know".split(" ").map((word, i, arr) => (
+              {"Frequently Asked Questions About AdNest".split(" ").map((word, i, arr) => (
                 <React.Fragment key={i}>
                   <span style={{ overflow: 'hidden', display: 'inline-flex', verticalAlign: 'bottom' }}>
                     <motion.span
@@ -111,7 +111,7 @@ const FAQ = () => {
               viewport={{ once: false, amount: 0.5 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              We work closely with ambitious brands to create social strategies that make a real difference. Here’s what some of our clients say about working with us.
+              Find answers to common questions about AdNest's social media marketing services, content creation, paid advertising, and digital marketing strategies.
             </motion.p>
           </div>
 
@@ -231,7 +231,7 @@ const FAQ = () => {
                 hidden: {}
               }}
             >
-              {"Everything You Need to Know".split(" ").map((word, i, arr) => (
+              {"Frequently Asked Questions About AdNest".split(" ").map((word, i, arr) => (
                 <React.Fragment key={i}>
                   <span style={{ overflow: 'hidden', display: 'inline-flex', verticalAlign: 'bottom' }}>
                     <motion.span
@@ -253,7 +253,7 @@ const FAQ = () => {
               viewport={{ once: false, amount: 0.5 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              We work closely with ambitious brands to create social strategies that make a real difference. Here’s what some of our clients say about working with us.
+              Find answers to common questions about AdNest's social media marketing services, content creation, paid advertising, and digital marketing strategies.
             </motion.p>
           </div>
         </div>

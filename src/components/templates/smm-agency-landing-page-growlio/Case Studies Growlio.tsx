@@ -74,21 +74,21 @@ const caseStudiesData = [
   {
     name: 'Footwear - Shoes ',
     logo: 'Footwear',
-    description: 'We Created Eye-Catching Product Content For Footwear, Showcasing Its Shoe Collection Through Engaging Visuals And Strategic Social Media Campaigns. With Targeted Advertising And Product-Focused Creative, We Helped Attract The Right Audience, Strengthen Brand Awareness, And Drive More Sales.',
+    description: 'We created engaging product photography and social media content to showcase Footwear’s shoe collection. Through targeted advertising and creative campaigns, we helped strengthen brand awareness, reach potential customers, and support sales growth.',
     image: '/assets/footwear.jpg',
     metrics: ['+185% - Engagement', '+320% - Reach', '+240% - Sales']
   },
   {
     name: 'Booston - Electrolyte Drink',
     logo: 'Booston',
-    description: 'We Introduced Booston’s Electrolyte Drink Through A Fresh Product Launch Strategy, Creating Engaging Product Visuals And Promotional Content To Highlight Its Refreshing Hydration Benefits. Our Awareness Campaign Helped Build Brand Recognition, Connect With New Audiences.',
+    description: 'We developed a product launch strategy for Booston’s electrolyte drink, combining promotional visuals and engaging social media content. Through brand awareness campaigns, we introduced the product to new audiences and helped increase engagement, reach, and sales.',
     image: '/assets/booston.webp',
     metrics: ['+150% - Engagement', '+210% - Reach', '+190% - Sales']
   },
   {
     name: 'Amber Craft - Beauty',
     logo: 'Amber Craft',
-    description: 'We Designed Premium Product Packaging For Amber Craft, Giving Its Handmade Beauty Creations A More Distinctive And Memorable Brand Presence. To Introduce The New Product, We Developed Engaging Promotional Creatives And Ran A Brand Awareness Campaign.',
+    description: 'We designed premium product packaging and promotional creatives for Amber Craft to build a distinctive beauty brand identity. Through product-focused content and social media campaigns, we helped showcase its handmade beauty products and strengthen brand recognition.',
     image: '/assets/amber.webp',
     metrics: ['+200% - Engagement', '+400% - Reach', '+310% - Sales']
   },
@@ -96,19 +96,17 @@ const caseStudiesData = [
     name: 'Triggr - Wireless Earbuds',
     logo: 'Trigger',
     image: '/assets/air.jpg',
-    description: 'We Built A Product-Focused Website For Triggr’s Wireless Earbuds, Creating A Clear And Engaging Experience For Potential Buyers. We Also Configured Google Tag Manager To Track Key User Actions And Structured A Conversion Funnel To Guide Visitors From Product Discovery Toward Purchase.',
+    description: 'We developed a product-focused website for Triggr’s wireless earbuds, creating a clear experience for potential buyers. We also implemented Google Tag Manager to track website interactions and support conversion tracking, lead generation, and data-driven marketing.',
     metrics: ['+120% - Leads', '+180% - Reach', '+145% - Signups']
   },
   {
     name: 'Bistro - Fast Food',
     logo: 'Bistro',
     image: '/assets/bistro.webp',
-    description: 'We Created A Complete Set Of Promotional Brand Posters For Bistro, Bringing Its Food Offers And Brand Identity Together Through Consistent Visual Design, We Ran Location-Focused Advertising To Reach People In The Surrounding Area, Increase Local Visibility, And Encourage More Visits.',
+    description: 'We designed promotional posters and branded marketing creatives for Bistro to showcase its food offers and strengthen its visual identity. We also used location-focused digital advertising to reach nearby customers, improve local brand visibility, and encourage more people to visit the restaurant.',
     metrics: ['+220% - Engagement', '+280% - Reach', '+170% - Visits']
   },
 ];
-
-
   const activeData = caseStudiesData[activeStudyIndex] ?? caseStudiesData[0];
 
   const renderLogos = () => (
@@ -211,7 +209,7 @@ const caseStudiesData = [
             viewport={{ once: false, amount: 0.5 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            Explore How We Help Brands Turn Creative Ideas And Smart Social Strategies Into Measurable Results.
+            Explore How Adnest Help Brands Turn Creative Ideas And Smart Social Strategies Into Measurable Results.
           </motion.p>
         </div>
 
@@ -418,7 +416,7 @@ color: activeData.name === 'Triggr - Wireless Earbuds'
               viewport={{ once: false, amount: 0.5 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              Explore How We Help Brands Turn Creative Ideas And Smart Social Strategies Into Measurable Results.
+              Explore How Adnest Help Brands Turn Creative Ideas And Smart Social Strategies Into Measurable Results.
             </motion.p>
           </div>
         </div>

@@ -3,7 +3,7 @@ import { useState, useEffect, type FormEvent } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
-const CONTACT_EMAIL = "tanvirkabirmoon2@gamil.com";
+const CONTACT_EMAIL = "hello@adnestbd.com";
 const WHATSAPP_NUMBER = "8801306247135";
 
 const contactLetters = {
@@ -37,46 +37,65 @@ export default function ContactGrowlio() {
   const [lastName, setLastName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
-  const [permission, setPermission] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitStatus, setSubmitStatus] = useState("");
+  const [showSuccessPopup, setShowSuccessPopup] = useState(false);
 
   useEffect(() => {
-  const handlePackageSelected = (event: Event) => {
-    const customEvent = event as CustomEvent<string>;
-    setMessage(customEvent.detail);
-  };
+    const handlePackageSelected = (event: Event) => {
+      const customEvent = event as CustomEvent<string>;
+      setMessage(customEvent.detail);
+    };
 
-  window.addEventListener("adnest-package-selected", handlePackageSelected);
+    window.addEventListener("adnest-package-selected", handlePackageSelected);
 
-  return () => {
-    window.removeEventListener("adnest-package-selected", handlePackageSelected);
-  };
-}, []);
+    return () => {
+      window.removeEventListener("adnest-package-selected", handlePackageSelected);
+    };
+  }, []);
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
 
-    if (!permission) {
-      alert("Please confirm that we can contact you.");
-      return;
+    setIsSubmitting(true);
+    setSubmitStatus("");
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          firstName,
+          lastName,
+          email,
+          message,
+        }),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Unable to send your message.");
+      }
+
+      setShowSuccessPopup(true);
+      setSubmitStatus("");
+      setFirstName("");
+      setLastName("");
+      setEmail("");
+      setMessage("");
+    } catch (error) {
+      console.error("Contact form submission failed:", error);
+      setSubmitStatus(
+        error instanceof Error
+          ? error.message
+          : "Something went wrong. Please try again."
+      );
+    } finally {
+      setIsSubmitting(false);
     }
-
-    const subject = encodeURIComponent(
-      `Website Inquiry from ${firstName} ${lastName}`
-    );
-
-    const body = encodeURIComponent(
-      `Hello AdNest BD,
-
-Name: ${firstName} ${lastName}
-Email: ${email}
-
-Message:
-${message}
-
-I agree to be contacted regarding this inquiry.`
-    );
-
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -229,39 +248,54 @@ I agree to be contacted regarding this inquiry.`
                   />
                 </div>
 
-                <label className="adnest-contact-permission">
-                  <input
-                    type="checkbox"
-                    checked={permission}
-                    onChange={(event) =>
-                      setPermission(event.target.checked)
-                    }
-                  />
-
-                  <span>
-                    I agree to be contacted about my inquiry.
-                  </span>
-                </label>
-
                 <button
                   type="submit"
                   className="adnest-contact-submit"
+                  disabled={isSubmitting}
                 >
-                  <span>Send Message</span>
+                  <span>{isSubmitting ? "Sending..." : "Send Message"}</span>
 
                   <span className="adnest-contact-submit-icon">
                     <ArrowRight size={19} />
                   </span>
                 </button>
 
-                <p className="adnest-contact-form-note">
-                  Your message will open in your email app.
+                <p className="adnest-contact-form-note" role="status" aria-live="polite">
+                  {submitStatus || "Your message will be sent securely to AdNest BD."}
                 </p>
               </form>
             </div>
           </div>
         </motion.div>
       </div>
+
+      {showSuccessPopup && (
+        <div className="adnest-success-overlay">
+          <div
+            className="adnest-success-popup"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="adnest-success-title"
+          >
+            <div className="adnest-success-icon">✓</div>
+
+            <h2 id="adnest-success-title">
+              Message sent successfully!
+            </h2>
+
+            <p>
+              Thank you for contacting AdNest BD. We'll get back to you soon.
+            </p>
+
+            <button
+              type="button"
+              onClick={() => setShowSuccessPopup(false)}
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      )}
 
       <style>{`
         .adnest-contact-section {
@@ -522,6 +556,84 @@ I agree to be contacted regarding this inquiry.`
           color: rgba(255, 255, 255, 0.45);
           font-size: 11px;
           line-height: 1.5;
+        }
+
+        /* Success popup */
+        .adnest-success-overlay {
+          position: fixed;
+          inset: 0;
+          z-index: 99999;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding: 20px;
+          background: rgba(0, 0, 0, 0.75);
+          backdrop-filter: blur(5px);
+        }
+
+        .adnest-success-popup {
+          width: 100%;
+          max-width: 420px;
+          padding: 40px 30px;
+          border-radius: 12px;
+          background: #FBFADD;
+          color: #034E47;
+          text-align: center;
+          box-shadow: 0 20px 70px rgba(0, 0, 0, 0.3);
+          animation: adnestPopupIn 0.3s ease;
+        }
+
+        .adnest-success-icon {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          width: 65px;
+          height: 65px;
+          margin: 0 auto 20px;
+          border-radius: 50%;
+          background: #20A889;
+          color: white;
+          font-size: 36px;
+          font-weight: 700;
+        }
+
+        .adnest-success-popup h2 {
+          margin: 0 0 12px;
+          font-size: 24px;
+          font-weight: 700;
+        }
+
+        .adnest-success-popup p {
+          margin: 0 0 25px;
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .adnest-success-popup button {
+          width: 100%;
+          padding: 14px;
+          border: none;
+          border-radius: 5px;
+          background: #034E47;
+          color: white;
+          font-size: 14px;
+          font-weight: 700;
+          cursor: pointer;
+        }
+
+        .adnest-success-popup button:hover {
+          background: #20A889;
+        }
+
+        @keyframes adnestPopupIn {
+          from {
+            opacity: 0;
+            transform: translateY(15px) scale(0.96);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+          }
         }
 
         /* Tablet */
