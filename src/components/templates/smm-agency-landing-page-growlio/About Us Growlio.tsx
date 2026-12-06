@@ -547,6 +547,8 @@ leads, and support sustainable business growth.
           border-top: 2px solid var(--about-green);
           border-bottom: 2px solid var(--about-green);
           font-family: Arial, Helvetica, sans-serif;
+          border-left: none;
+          border-right: none;
         }
 
         .adnest-about-design *,
@@ -699,53 +701,61 @@ leads, and support sustainable business growth.
           letter-spacing: 0.02em;
         }
 
-        /* FULL-WIDTH DESKTOP BANNER */
-        .adnest-about-banner {
-          position: relative;
-          left: 50%;
-          transform: translateX(-50%);
-          width: 100vw;
-          max-width: 100vw;
-          height: 185px;
-          margin: 0 0 18px;
-          overflow: hidden;
-          background: var(--about-green);
-        }
+/* FULL-WIDTH DESKTOP BANNER */
 
-        .adnest-about-banner-content {
-          position: absolute;
-          top: -75px;
-          left: -8%;
-          display: flex;
-          flex-direction: column;
-          gap: 0;
-          width: 120%;
-          transform: rotate(-8deg);
-        }
+/* FULL-WIDTH DESKTOP BANNER */
+.adnest-about-banner {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1600px;
+  max-width: 1600px;
+  height: 285px;
+  margin: 0;
+  overflow: hidden;
+  background: var(--about-green);
+}
 
-        .adnest-about-banner-row {
-          display: flex;
-          align-items: center;
-          justify-content: space-around;
-          gap: 30px;
-          width: max-content;
-          color: var(--about-bg);
-          font-family: var(--font-display), Georgia, "Times New Roman", serif;
-          font-size: clamp(60px, 8vw, 120px);
-          font-weight: 700;
-          line-height: 0.95;
-          letter-spacing: -0.06em;
-          white-space: nowrap;
-        }
+/* CENTERED PATTERNED TEXT AREA */
+.adnest-about-banner-content {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 130%;
+  height: 185px;
+  transform: translateX(-50%) rotate(-8deg);
+}
 
-        .adnest-about-banner-row:nth-child(even) {
-          margin-left: -200px;
-        }
+/* BANNER TEXT ROWS */
+.adnest-about-banner-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  width: max-content;
+  color: var(--about-bg);
+  font-family: var(--font-display), Georgia, "Times New Roman", serif;
+  font-size: clamp(60px, 8vw, 120px);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+}
 
-        .adnest-about-banner-row .outline {
-          color: transparent;
-          -webkit-text-stroke: 1.5px var(--about-bg);
-        }
+.adnest-about-banner-row:nth-child(even) {
+  margin-left: -200px;
+}
+
+.adnest-about-banner-row .outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--about-bg);
+}
+
 
         /* TABLET */
         @media (max-width: 900px) {
@@ -958,7 +968,7 @@ const styles = {
   aboutSection: {
     position: "absolute" as const,
     width: "1600px",
-    height: "756px",
+    height: "745px",
     left: "0px",
     top: "133px",
   },
