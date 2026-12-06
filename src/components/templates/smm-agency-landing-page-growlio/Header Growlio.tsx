@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
+import AdNestLogo from "@/components/AdNestLogo";
 
 const svgUrls = [
   '/assets/1.svg',
@@ -104,14 +105,9 @@ const Header = () => {
           zIndex: 50,
           backgroundColor: isMenuOpen ? 'var(--growlio-surface-1)' : 'var(--growlio-ink-4)'
         } : styles['navBar']}>
-          <div style={styles['logoGroup']}>
-            <svg width="22" height="20" viewBox="0 0 22 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M11 0L21.3923 10L11 20L0.607696 10L11 0Z" fill="var(--growlio-green-1)"/>
-              <path d="M11 4.5L16.5 10L11 15.5L5.5 10L11 4.5Z" fill="var(--growlio-surface-1)"/>
-            </svg>
-            <span style={styles['logoText']}>AdNest</span>
-          </div>
-
+<div style={{ ...styles['logoGroup'], gap: "8px" }}>
+  <AdNestLogo iconSize={32} textSize={32} gap={8} />
+</div>
           {!isMobile && (
             <div style={styles['menuGroup']}>
 

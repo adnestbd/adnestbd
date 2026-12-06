@@ -7,6 +7,7 @@ import media4 from "@/assets/a5.svg";
 import media5 from "@/assets/a6.svg";
 import React, { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
+import AdNestLogo from "@/components/AdNestLogo";
 
 const Footer = () => {
   const [scale, setScale] = useState(1);
@@ -203,13 +204,9 @@ const socialIcons = [
               </div>
             </div>
 
-            <div className="logo-container" style={{ position: 'relative', left: 'auto', top: 'auto', marginTop: '20px' }}>
-              <svg width="40" height="37" viewBox="0 0 66 61" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M33 0L64.1769 30.5L33 61L1.82309 30.5L33 0Z" fill="var(--growlio-surface-24)"/>
-                <path d="M33 13.725L49.5 30.5L33 47.275L16.5 30.5L33 13.725Z" fill="var(--growlio-green-1)"/>
-              </svg>
-             <h2 className="logo-text" style={{ fontSize: '36px', fontFamily: 'var(--font-display)' }}>ADNEST</h2>
-            </div>
+<div className="logo-container" style={{ position: 'relative', left: 'auto', top: 'auto', marginTop: '20px' }}>
+  <AdNestLogo iconSize={40} textSize={36} gap={8} color="#FFFFFF" />
+</div>
             
             <p className="copyright" style={{ position: 'relative', left: 'auto', top: 'auto', transform: 'none', textAlign: 'center', marginTop: '20px', fontSize: '14px' }}>© 2024 AdNest BD. All Rights Reserved.</p>
           </div>
@@ -420,11 +417,7 @@ const socialIcons = [
           viewport={{ once: false, amount: 0.5 }}
           transition={{ duration: 0.6, delay: 0.8 }}
         >
-          <svg width="66" height="61" viewBox="0 0 66 61" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M33 0L64.1769 30.5L33 61L1.82309 30.5L33 0Z" fill="var(--growlio-surface-24)"/>
-            <path d="M33 13.725L49.5 30.5L33 47.275L16.5 30.5L33 13.725Z" fill="var(--growlio-green-1)"/>
-          </svg>
-          <h2 className="logo-text" style={{ fontFamily: 'var(--font-display)' }}>ADNEST</h2>
+          <AdNestLogo iconSize={66} textSize={58} gap={12} color="#FFFFFF" />
         </motion.div>
 
         <motion.p 

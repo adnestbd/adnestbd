@@ -450,7 +450,7 @@ const About = () => {
                 <h3>CONTACT:</h3>
 
                 <a href="mailto:hello@adnestbd.com">
-                  HELLO@ADNESTBD.COM
+                  hello@adnestbd.com
                 </a>
               </div>
 
