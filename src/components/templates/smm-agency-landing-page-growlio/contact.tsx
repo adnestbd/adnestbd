@@ -81,6 +81,17 @@ export default function ContactGrowlio() {
       }
 
       setShowSuccessPopup(true);
+
+      // Track successful contact form submission in Google Tag Manager
+      const w = window as Window & {
+        dataLayer?: Record<string, unknown>[];
+      };
+
+      w.dataLayer = w.dataLayer || [];
+      w.dataLayer.push({
+        event: "adnest_lead",
+      });
+
       setSubmitStatus("");
       setFirstName("");
       setLastName("");
